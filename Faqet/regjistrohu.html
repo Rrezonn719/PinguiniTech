@@ -25,5 +25,85 @@
   </header>
 
 
+    <main class="container section auth">
+    <section class="card form-card">
+      <h1>Krijo llogari</h1>
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="rName">Emri i plotë</label>
+          <input type="text" id="rName" name="name" autocomplete="name" required minlength="3">
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="rEmail">Email</label>
+          <input type="email" id="rEmail" name="email" autocomplete="email" required>
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="rPlatform">Platforma kryesore</label>
+          <select id="rPlatform" name="platform" required>
+            <option value="">Zgjidh platformën</option>
+            <option>PC</option><option>PlayStation</option><option>Xbox</option>
+            <option>Nintendo</option><option>Mobile</option>
+          </select>
+          <small class="error"></small>
+        </div>
+        <fieldset class="field">
+          <legend>Zhanri i preferuar</legend>
+          <label class="check"><input type="radio" name="genre" value="aksion" checked> Aksion</label>
+          <label class="check"><input type="radio" name="genre" value="sport"> Sport</label>
+          <label class="check"><input type="radio" name="genre" value="strategji"> Strategji</label>
+        </fieldset>
+        <div class="field">
+          <label for="rPass">Fjalëkalimi</label>
+          <div class="pass-wrap">
+            <input type="password" id="rPass" name="password" autocomplete="new-password" required minlength="6">
+            <button type="button" class="toggle-pass" data-target="rPass">Shfaq</button>
+          </div>
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label for="rPass2">Përsërit fjalëkalimin</label>
+          <input type="password" id="rPass2" name="password2" autocomplete="new-password" required>
+          <small class="error"></small>
+        </div>
+        <label class="check"><input type="checkbox" id="rTerms" name="terms" required> I pranoj kushtet e përdorimit</label>
+        <small class="error"></small>
+        <label class="check"><input type="checkbox" name="news"> Dua të marr oferta me email</label>
+        <button class="btn" type="submit">Regjistrohu</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+      <p>Ke llogari? <a href="login.html">Hyr këtu</a></p>
+    </section>
+  </main>
+
+
+   <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html"><img src="img/logo.svg" alt="" width="36" height="36">Pinguini<span>Tech</span></a>
+        <p>Pajisje gaming origjinale me garanci, për lojtarët në Kosovë.</p>
+      </div>
+      <nav aria-label="Lidhje të shpejta">
+        <h3>Lidhje</h3>
+        <ul>
+          <li><a href="index.html">Ballina</a></li>
+          <li><a href="produktet.html">Produktet</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Hyrje</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Kontakt</h3>
+        <p><a href="mailto:info@pinguinitech.com">info@pinguinitech.com</a></p>
+        <p>Prishtinë, Kosovë</p>
+      </address>
+    </div>
+    <p class="footer-bottom">© 2026 Pinguini Tech. Të gjitha të drejtat e rezervuara.</p>
+  </footer>
+  <script src="js/main.js"></script>
+
+
+
 </body>
 </html>
