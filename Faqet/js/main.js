@@ -36,3 +36,22 @@ if (slider) {
   goTo(0);
   restart();
 }
+
+/* Shfaq / Fshih fjalëkalimin */
+document.querySelectorAll(".toggle-pass").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const input = document.getElementById(btn.dataset.target);
+    const show = input.type === "password";
+    input.type = show ? "text" : "password";
+    btn.textContent = show ? "Fshih" : "Shfaq";
+  });
+});
+
+/* Validimi i te dhenave Login  */
+function setError(el, msg) {
+  const holder = el.closest(".field") || el.parentElement;
+  const out = holder.querySelector(".error") || el.parentElement.nextElementSibling;
+  if (out) out.textContent = msg;
+  el.classList.toggle("invalid", Boolean(msg));
+  return !msg;
+}
