@@ -58,8 +58,8 @@ function setError(el, msg) {
 
 function validateField(el) {
   const v = el.value.trim();
-  if (el.type === "checkbox") return setError(el, el.checked ? "" : "Duhet ta pranosh kushtet.");
-  if (el.required && !v) return setError(el, "Ky fushë është e detyrueshme.");
+  if (el.type === "checkbox") return setError(el, el.checked ? "" : "Duhet të pranosh kushtet.");
+  if (el.required && !v) return setError(el, "Kjo fushë është e detyrueshme.");
   if (el.type === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return setError(el, "Shkruaj një email të vlefshëm.");
   if (el.minLength > 0 && v.length < el.minLength) return setError(el, "Minimumi është " + el.minLength + " karaktere.");
   return setError(el, "");
