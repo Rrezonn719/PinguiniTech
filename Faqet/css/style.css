@@ -27,3 +27,14 @@ a { color: var(--cyan); }
 .section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
 .lead { color: var(--muted); margin-bottom: 1.5rem; max-width: 60ch; }
 
+
+/* Header dhe navigimi */
+.site-header { background: var(--surface); border-bottom: 2px solid var(--cyan); position: sticky; top: 0; z-index: 10; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; min-height: 64px; }
+.logo { display: inline-flex; align-items: center; gap: .6rem; font: 800 1.4rem var(--font-head); color: var(--text); text-decoration: none; }
+.logo span { color: var(--cyan); }
+.nav-list { list-style: none; display: flex; align-items: center; gap: 1.25rem; }
+.nav-list a:not(.btn) { color: var(--text); text-decoration: none; padding: .3rem 0; border-bottom: 2px solid transparent; }
+.nav-list a:not(.btn):hover, .nav-list a.active:not(.btn) { border-bottom-color: var(--cyan); }
+.nav-list a.btn.active { outline: 2px solid var(--cyan); }
+.menu-toggle { display: none; background: none; border: 0; color: var(--text); font-size: 1.6rem; cursor: pointer; }
