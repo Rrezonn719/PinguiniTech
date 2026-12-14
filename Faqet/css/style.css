@@ -58,3 +58,21 @@ a { color: var(--cyan); }
 .card p { color: var(--muted); }
 .card li strong { color: var(--text); }
 
+
+/* Faqja e produkteve */
+.layout { display: flex; gap: var(--gap); align-items: flex-start; }
+.layout > section { flex: 3; }
+.layout .cards .card { flex: 1 1 200px; }
+.tips { flex: 1 1 240px; border-left: 4px solid var(--cyan); }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.25rem; }
+.chip { background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: .4rem 1rem; cursor: pointer; font: 600 .9rem var(--font-body); }
+.chip:hover { border-color: var(--cyan); }
+.chip.active { background: var(--cyan); color: #0b2a28; border-color: var(--cyan); }
+.product { padding: 0; overflow: hidden; }
+.product h3, .product p { padding: 0 1.25rem; }
+.product h3 { margin-top: 1rem; }
+.product-img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; }
+.price { color: var(--orange) !important; font-weight: 700; font-size: 1.15rem; padding-bottom: 1.25rem !important; margin-top: .5rem; }
+.two-col { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.hidden { display: none; }
+
