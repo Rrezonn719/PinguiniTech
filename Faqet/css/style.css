@@ -1,0 +1,16 @@
+/* Variablat e dizajnit */
+:root {
+  --bg: #181638;
+  --surface: #241f4d;
+  --surface-2: #2e2960;
+  --orange: #ff9f1c;
+  --cyan: #35e0d0;
+  --text: #eef0fa;
+  --muted: #aeb2d1;
+  --line: #3b3675;
+  --radius: 6px;
+  --gap: 1.5rem;
+  --font-head: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+  --font-body: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
