@@ -132,3 +132,19 @@ input.invalid, select.invalid { border-color: #ff8aa8; }
   .layout > section, .tips { width: 100%; flex: none; }
   .hero h1 { font-size: 2.4rem; }
 }
+
+
+/* Responsive: celular */
+@media (max-width: 640px) {
+  .menu-toggle { display: block; }
+  .site-header nav { position: absolute; top: 64px; left: 0; right: 0; background: var(--surface); display: none; }
+  .site-header nav.open { display: block; }
+  .nav-list { flex-direction: column; align-items: flex-start; padding: 1rem 1.25rem; }
+  .slide { height: 440px; flex-direction: column-reverse; justify-content: center; padding: 1rem 3.2rem 2.5rem; gap: 1rem; text-align: center; }
+  .slide-img { height: 180px; max-width: 100%; }
+  .slide-text h2 { font-size: 1.3rem; }
+  h1 { font-size: 1.8rem; }
+  .hero h1 { font-size: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .slides { transition: none; } }
+
