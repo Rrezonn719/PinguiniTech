@@ -98,3 +98,17 @@ a { color: var(--cyan); }
 .dots button.active { background: var(--cyan); border-color: var(--cyan); }
 
 
+/* Formularët */
+.auth { display: flex; justify-content: center; }
+.form-card { max-width: 480px; flex: 1 1 100%; }
+.field { display: flex; flex-direction: column; margin-bottom: 1rem; border: 0; }
+.field label, legend { font-weight: 600; margin-bottom: .3rem; }
+input[type=text], input[type=email], input[type=password], select { padding: .65rem .8rem; border: 1px solid var(--line); border-radius: 8px; font: 1rem var(--font-body); width: 100%; background: var(--surface-2); color: var(--text); }
+.pass-wrap { display: flex; gap: .5rem; }
+.toggle-pass { background: var(--surface-2); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 0 .9rem; cursor: pointer; font: 600 .9rem var(--font-body); }
+.check { display: flex; align-items: center; gap: .5rem; margin-bottom: .8rem; font-weight: 400; }
+.error { color: #ff8aa8; min-height: 1.1em; font-size: .85rem; }
+input.invalid, select.invalid { border-color: #ff8aa8; }
+.form-msg { margin: .8rem 0; font-weight: 600; color: var(--cyan) !important; }
+.form-card form + p { margin-top: 1rem; }
+
