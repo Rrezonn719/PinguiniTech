@@ -44,7 +44,17 @@ a { color: var(--cyan); }
 .nav-list a.btn.active { outline: 2px solid var(--cyan); }
 .menu-toggle { display: none; background: none; border: 0; color: var(--text); font-size: 1.6rem; cursor: pointer; }
 
+
 /* Hero */
 .hero { background: linear-gradient(120deg, #2e2960, #181638 75%); padding: 4.5rem 0; border-bottom: 1px solid var(--line); }
 .hero h1 { max-width: 20ch; font-size: 2.6rem; }
 .hero p { max-width: 55ch; margin-bottom: 1.5rem; color: var(--muted); }
+
+/* Kartat */
+.cards { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.card { background: var(--surface); border-radius: var(--radius); padding: 1.5rem; border: 1px solid var(--line); flex: 1 1 260px; }
+.card ul { padding-left: 1.2rem; }
+.card li { margin-bottom: .5rem; }
+.card p { color: var(--muted); }
+.card li strong { color: var(--text); }
+
