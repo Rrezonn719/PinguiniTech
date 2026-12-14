@@ -43,3 +43,8 @@ a { color: var(--cyan); }
 .nav-list a:not(.btn):hover, .nav-list a.active:not(.btn) { border-bottom-color: var(--cyan); }
 .nav-list a.btn.active { outline: 2px solid var(--cyan); }
 .menu-toggle { display: none; background: none; border: 0; color: var(--text); font-size: 1.6rem; cursor: pointer; }
+
+/* Hero */
+.hero { background: linear-gradient(120deg, #2e2960, #181638 75%); padding: 4.5rem 0; border-bottom: 1px solid var(--line); }
+.hero h1 { max-width: 20ch; font-size: 2.6rem; }
+.hero p { max-width: 55ch; margin-bottom: 1.5rem; color: var(--muted); }
